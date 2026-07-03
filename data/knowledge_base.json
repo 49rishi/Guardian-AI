@@ -1,0 +1,14 @@
+[
+  {"id": "flood-1", "topic": "flood", "text": "During a flood, move immediately to higher ground. Avoid walking or driving through moving water — six inches of fast water can knock you down and one foot can sweep a vehicle away."},
+  {"id": "flood-2", "topic": "flood", "text": "Turn off electricity and gas at the main switch if instructed by authorities and if it is safe to reach them without standing in water."},
+  {"id": "earthquake-1", "topic": "earthquake", "text": "During an earthquake: Drop, Cover, and Hold On. Get under sturdy furniture, stay away from windows, and hold on until shaking stops."},
+  {"id": "earthquake-2", "topic": "earthquake", "text": "After an earthquake, check for gas leaks by smell, check structural damage before re-entering buildings, and expect aftershocks."},
+  {"id": "wildfire-1", "topic": "wildfire", "text": "If a wildfire is approaching, evacuate early rather than waiting for a mandatory order. Close all windows and doors, and remove flammable items from around your home if time allows."},
+  {"id": "hurricane-1", "topic": "hurricane", "text": "Before a hurricane, secure loose outdoor objects, board windows, and stock at least 3 days of water and non-perishable food per person."},
+  {"id": "medical-1", "topic": "medical", "text": "For severe bleeding, apply firm direct pressure with a clean cloth and keep the injured area elevated above heart level if possible until help arrives."},
+  {"id": "medical-2", "topic": "medical", "text": "For suspected heatstroke, move the person to shade, remove excess clothing, and cool the body with water or damp cloths while seeking emergency care immediately."},
+  {"id": "medical-3", "topic": "medical", "text": "If someone is unresponsive and not breathing normally, begin CPR: 30 chest compressions followed by 2 rescue breaths, and call for emergency help immediately."},
+  {"id": "general-1", "topic": "general", "text": "Keep an emergency kit with water, food, flashlight, batteries, first aid supplies, medications, and copies of important documents."},
+  {"id": "general-2", "topic": "general", "text": "Always verify disaster news through official government or emergency management channels before acting on unconfirmed reports, especially from social media."},
+  {"id": "general-3", "topic": "general", "text": "If evacuating, tell a trusted contact your destination and route, and keep your phone charged with a portable power bank if available."}
+]
